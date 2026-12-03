@@ -1,17 +1,22 @@
 # Storybook Paraglide JS addon
 
+[![npm version](https://img.shields.io/npm/v/storybook-paraglide-js)](https://www.npmjs.com/package/storybook-paraglide-js) [![npm downloads](https://img.shields.io/npm/dm/storybook-paraglide-js)](https://www.npmjs.com/package/storybook-paraglide-js) [![license](https://img.shields.io/npm/l/storybook-paraglide-js)](https://github.com/stevensacks/storybook-paraglide-js/blob/main/LICENSE)
+
 Easy [Paraglide JS](https://paraglidejs.com) Storybook integration.
-
-Required Peer Dependencies:
-
-- Version 10.x - storybook - `^9.0.0 || ^10.0.0`
-- @inlang/paraglide-js - `^2.0.0 || ^3.0.0`
 
 This Storybook addon assumes your project is already set up with [Paraglide JS](https://paraglidejs.com/getting-started),
 with a compiled `paraglide` output directory, and that it is properly configured and working.
 
 This addon is **framework agnostic**. Paraglide compiles your messages into plain functions, so there is no
 provider to wrap your stories in. It works with React, Svelte, Vue, Solid, Angular and web components alike.
+
+## Versions
+
+The major version of this addon matches the major version of Storybook: use 11.x with Storybook 11, 10.x with Storybook 10, and so on.
+
+Version 11.x also requires:
+
+- @inlang/paraglide-js `^2.0.0 || ^3.0.0`
 
 ## Installation
 
