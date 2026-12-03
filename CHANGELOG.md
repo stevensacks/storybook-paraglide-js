@@ -1,3 +1,15 @@
+# v11.0.2 (Thu Dec 03 2026)
+
+#### 🐛 Bug Fix
+
+- chore: fix addon catalog metadata [#11](https://github.com/stevensacks/storybook-paraglide-js/pull/11) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v11.0.1 (Thu Dec 03 2026)
 
 #### 🐛 Bug Fix
