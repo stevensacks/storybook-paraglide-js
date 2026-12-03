@@ -3,6 +3,7 @@
     "version": "11.0.1",
     "description": "Add Paraglide JS support to Storybook",
     "keywords": [
+        "storybook-addon",
         "storybook-addons",
         "storybook-i18n",
         "paraglide",
@@ -118,7 +119,6 @@
             "react",
             "svelte",
             "vue",
-            "solid",
             "web-components",
             "angular"
         ],
