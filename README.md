@@ -5,7 +5,7 @@ Easy [Paraglide JS](https://paraglidejs.com) Storybook integration.
 Required Peer Dependencies:
 
 - Version 10.x - storybook - `^9.0.0 || ^10.0.0`
-- @inlang/paraglide-js - `^2.0.0`
+- @inlang/paraglide-js - `^2.0.0 || ^3.0.0`
 
 This Storybook addon assumes your project is already set up with [Paraglide JS](https://paraglidejs.com/getting-started),
 with a compiled `paraglide` output directory, and that it is properly configured and working.
