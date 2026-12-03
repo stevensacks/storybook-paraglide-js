@@ -1,3 +1,25 @@
+# v11.0.0 (Thu Dec 03 2026)
+
+#### 💥 Breaking Change
+
+- feat!: bump major version for Storybook 11 peer dependency support [#4](https://github.com/stevensacks/storybook-paraglide-js/pull/4) ([@stevensacks](https://github.com/stevensacks))
+
+#### 🚀 Enhancement
+
+- feat: support Paraglide JS 3 and depend on stable Storybook 11 [#8](https://github.com/stevensacks/storybook-paraglide-js/pull/8) ([@stevensacks](https://github.com/stevensacks))
+
+#### 🐛 Bug Fix
+
+- feat: export definePreviewAddon for CSF Factories [#7](https://github.com/stevensacks/storybook-paraglide-js/pull/7) ([@stevensacks](https://github.com/stevensacks))
+- chore: bump storybook-i18n to 11.0.0-next.2 [#6](https://github.com/stevensacks/storybook-paraglide-js/pull/6) ([@stevensacks](https://github.com/stevensacks))
+- chore: update to Storybook 11 beta [#5](https://github.com/stevensacks/storybook-paraglide-js/pull/5) ([@stevensacks](https://github.com/stevensacks))
+
+#### Authors: 1
+
+- Steven Sacks ([@stevensacks](https://github.com/stevensacks))
+
+---
+
 # v10.0.3 (Tue Sep 15 2026)
 
 #### 🐛 Bug Fix
