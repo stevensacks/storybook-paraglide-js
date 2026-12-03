@@ -5,7 +5,7 @@ Easy [Paraglide JS](https://paraglidejs.com) Storybook integration.
 Required Peer Dependencies:
 
 - Version 10.x - storybook - `^9.0.0 || ^10.0.0`
-- @inlang/paraglide-js - `^2.0.0`
+- @inlang/paraglide-js - `^2.0.0 || ^3.0.0`
 
 This Storybook addon assumes your project is already set up with [Paraglide JS](https://paraglidejs.com/getting-started),
 with a compiled `paraglide` output directory, and that it is properly configured and working.
@@ -97,6 +97,29 @@ const preview: Preview = {
 };
 
 export default preview;
+```
+
+If your `preview.ts` uses CSF Factories (`definePreview`, the default format in Storybook 11), Storybook only loads the preview annotations of addons that you register in `addons`, so call this addon there. This addon already includes [storybook-i18n](https://github.com/stevensacks/storybook-i18n), so you do not register that one separately.
+
+```typescript
+import {definePreview} from '@storybook/react-vite';
+import addon from 'storybook-paraglide-js';
+import * as runtime from '../src/paraglide/runtime';
+
+export default definePreview({
+    addons: [addon()],
+    initialGlobals: {
+        locale: 'en',
+        locales: {
+            en: 'English',
+            fr: 'Français',
+            ja: '日本語',
+        },
+    },
+    parameters: {
+        paraglide: {runtime},
+    },
+});
 ```
 
 The `locales` values can take several shapes. Plain strings:
